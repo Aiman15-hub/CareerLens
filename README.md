@@ -55,6 +55,7 @@ streamlit run app.py
 ```
 
 The application will open in your web browser.
+
 ## 📊 How CareerLens Works
 
 1. Upload a resume in PDF format.
@@ -77,8 +78,11 @@ CareerLens provides automated resume analysis based on detected skills and text 
 
 ## 👩‍💻 Developer
 
-**Developed as a Python-based project using Streamlit.**
+Developed as a Python-based project using Streamlit.
 
+---
+
+⭐ If you find CareerLens interesting, feel free to explore the project and its features!
 ---
 
 ⭐ If you find CareerLens interesting, feel free to explore the project and its features!
