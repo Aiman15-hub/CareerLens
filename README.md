@@ -2,6 +2,8 @@
 
 **Analyze • Optimize • Get Hired**
 
+![CareerLens Dashboard](cl.png)
+
 CareerLens is a Python-based resume analysis application built with Streamlit. It helps users analyze their resumes against job descriptions by identifying matching skills, missing skills and text similarity.
 
 ## 🚀 Features
