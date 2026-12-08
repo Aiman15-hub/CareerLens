@@ -28,6 +28,7 @@ CareerLens is a Python-based resume analysis application built with Streamlit. I
 | NumPy | Numerical operations |
 | Pandas | Data handling |
 
+
 ## ⚙️ How to Run the Project
 
 ### 1. Clone the repository
@@ -55,6 +56,7 @@ streamlit run app.py
 ```
 
 The application will open in your web browser.
+
 
 ## 📊 How CareerLens Works
 
@@ -84,5 +86,3 @@ Developed as a Python-based project using Streamlit.
 
 ⭐ If you find CareerLens interesting, feel free to explore the project and its features!
 ---
-
-⭐ If you find CareerLens interesting, feel free to explore the project and its features!
