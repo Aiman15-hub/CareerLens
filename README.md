@@ -45,7 +45,7 @@ cd CareerLens
 ### 3. Install dependencies
 
 ```bash
-pip install streamlit pymupdf numpy pandas scikit-learn rapidocr-onnxruntime
+pip install -r requirements.txt
 ```
 
 ### 4. Run the application
@@ -55,7 +55,6 @@ streamlit run app.py
 ```
 
 The application will open in your web browser.
-
 ## 📊 How CareerLens Works
 
 1. Upload a resume in PDF format.
