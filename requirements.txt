@@ -1,0 +1,6 @@
+streamlit
+pymupdf
+numpy
+pandas
+scikit-learn
+rapidocr-onnxruntime
